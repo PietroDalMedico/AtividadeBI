@@ -1,0 +1,30 @@
+Desafios de Análise de Dados para a Dupla 🤔📊
+🏆 Qual loja teve o maior faturamento total no período? Como você chegou a esse resultado usando os relatórios? R:
+	Loja 4, usando o gráfico de colunas da soma das vendas por loja, identificamos que a loja 4 foi a que teve mais faturamento.
+
+📈 Existe alguma cidade/estado que apresentou queda constante nas vendas ao longo dos anos? Mostre usando o gráfico de linha! R:
+	Não, pois olhando o gráfico de linha, com os filtros criados, não foi possível identificar nenhuma loja que houve uma queda de vendas constante.
+
+🎯 Qual produto foi o mais vendido em quantidade ao longo de todo o histórico de vendas? Como comparar entre categorias? R:
+	O produto mais vendido foi o vestido, usando o cartão junto com o filtro de produtos, vimos que o vestido foi o mais vendido.
+
+💵 Qual vendedor realizou a maior quantidade de vendas? E qual teve o maior valor faturado? Mude os filtros e mostre! R:
+	O vendedor que teve a maior quantidade de vendas, foi o Jucelia Milagre. Já oq teve o maior faturamento foi o Elizeu Bensdorp.
+
+🛒 Em que mês e ano ocorreu o pico histórico de vendas totais? Altere os filtros de data e explique o contexto. R:
+	Foi em janeiro no ano de 2014, vendo o gráfico de linha e selecionando o filtro de mês, vemos isso.
+
+❗ Alguma loja teve vendas zeradas ou abaixo da meta mensal prevista? Demonstre utilizando o gráfico de cartão e dMetas.xlsx. R:
+	 Todas as lojas apresentaram um faturamento total abaixo da meta prevista. Nenhuma loja atingiu seu objetivo de vendas no período analisado.
+
+⚖️ Existe grande variação de preços entre produtos vendidos em diferentes estados? Analise gráficos de dispersão e mapas! R:
+	Sim, existe uma variação considerável no preço médio dos itens vendidos entre as cidades.
+
+🌈 Quais são os top 3 produtos por receita (quantidade x preço) e como sua venda se distribui entre as cidades? R:
+	Os 3 produtos que mais geraram receita foram: Sapatos, Vestido e Casaco.
+
+🔄 Aumentando o filtro para apenas produtos com vendas acima da média, quais lojas continuam entre as melhores colocadas? R:
+	As lojas melhores lojas foram a de São Paulo, Rio de Janeiro e depois vem Brasília 
+
+⏳ Como foi o desempenho ano a ano de um vendedor específico? Selecione no filtro e analise no gráfico de linha. R:
+		Nós escolhemos a vendedora Patricia Coimbra, no mês de março ela teve seu maior desempenho depois vemos uma caída eminente, após isso ele teve dois pequeno picos de vendas e 		faturamento.
